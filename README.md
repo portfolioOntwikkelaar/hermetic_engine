@@ -1,6 +1,6 @@
 # hermetic_engine
 
-![hermetic_engine](screenshots/layout.png)
+![hermetic_engine](screenchots/layout.png)
 # 🜍 Hermetic Engine
 
 A symbolic computation web app inspired by hermetic and alchemical systems.
